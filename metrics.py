@@ -8,7 +8,7 @@ def calculate_psi(df: pd.DataFrame) -> float:
     cur = df["current_pct"] / 100
 
     psi_per_band = (dev - cur) * np.log(dev / cur)
-    print(psi_per_band)
+    #print(psi_per_band)
     return float(psi_per_band.sum())
 
 def find_largest_shifts(df: pd.DataFrame, top_n: int = 3) -> list[dict]:
