@@ -20,7 +20,7 @@ tools = [
 ]
 
 messages = [
-    {"role": "user", "content": "What is the capital of France?"}
+    {"role": "user", "content": "What is the overall PSI for the current scorecard?"}
 ]
 
 response = client.messages.create(
