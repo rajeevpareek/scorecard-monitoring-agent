@@ -13,6 +13,7 @@ def calculate_psi(df: pd.DataFrame) -> float:
 
 def find_largest_shifts(df: pd.DataFrame, top_n: int = 3) -> list[dict]:
     """Return the top_n score bands that contribute most to PSI."""
+   # raise ValueError("scorecard data is missing the current_pct column")
     result = df.copy()
     result["shift_pct"] = result["current_pct"] - result["development_pct"]
     result["psi_contribution"] = (result["development_pct"] / 100 - result["current_pct"] / 100) * np.log(result["development_pct"] / 100 / (result["current_pct"] / 100))
